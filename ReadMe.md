@@ -1,3 +1,26 @@
+# Z Tech Cyber Firmware
+
+Custom, tool-focused Flipper Zero firmware maintained by Z Tech Cyber.
+
+- Keeps the complete official hardware and utility tool set
+- Removes bundled games from the build
+- Adds an embedded 128x64 Z Tech Cyber startup logo
+- Adds a matching updater splash and optional dashboard app
+- Preserves upstream regional radio restrictions and safety behavior
+
+Built on the official Flipper Devices firmware. The original project, license,
+developer documentation, and contribution information are preserved below.
+
+## Build on Windows
+
+```powershell
+.\fbt.cmd COMPACT=1 DEBUG=0 DIST_SUFFIX=ztech-cyber updater_package fap_my_flipper
+```
+
+The qFlipper-ready package is produced under `dist/f7-C`.
+
+## Official upstream documentation
+
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="/.github/assets/dark_theme_banner.png">
     <source media="(prefers-color-scheme: light)" srcset="/.github/assets/light_theme_banner.png">
@@ -6,7 +29,7 @@
         src="/.github/assets/light_theme_banner.png">
 </picture>
 
-# Flipper Zero Firmware
+# Flipper Zero Firmware (Upstream)
 
 - [Flipper Zero Official Website](https://flipper.net) - A simple way to explain to your friends what Flipper Zero can do.
 - [Flipper Zero Firmware Update](https://flipper.net/pages/downloads) - Improvements for your dolphin: latest firmware releases, upgrade tools for PC and mobile devices.

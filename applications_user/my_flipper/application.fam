@@ -1,0 +1,12 @@
+App(
+    appid="my_flipper",
+    name="Z Tech Cyber",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="my_flipper_app",
+    requires=["gui", "storage"],
+    stack_size=2 * 1024,
+    fap_category="Tools",
+    fap_description="Z Tech Cyber firmware dashboard",
+    fap_author="Z Tech Cyber",
+    fap_version="1.0.0",
+)

@@ -1,0 +1,9 @@
+App(
+    appid="ztech_startup",
+    name="Z Tech Cyber Startup",
+    apptype=FlipperAppType.STARTUP,
+    entry_point="ztech_startup_app",
+    requires=["gui"],
+    stack_size=2 * 1024,
+    order=110,
+)
